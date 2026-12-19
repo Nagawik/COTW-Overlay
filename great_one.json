@@ -1,0 +1,19 @@
+{
+  "_note": "Especes qui ont un Great One dans theHunter: Call of the Wild. Un petit logo s'affiche dans l'encadre quand l'espece visee est dans cette liste. Les noms s'ecrivent comme dans especes.json (majuscules et accents sans importance). Ajoute ou retire des lignes si le jeu change. Liste etablie en novembre 2026 d'apres les notes de patch officielles (cerf mulet, loup gris, sanglier, chevreuil, taruca, jaguar), des discussions de joueurs (cerf de virginie, cerf elaphe, ours noir, elan, daim) et un guide de joueurs (jharal, renard roux, faisan). Certains Great Ones n'existent que sur certaines reserves.",
+  "especes": [
+    "cerf de virginie",
+    "cerf elaphe",
+    "ours noir",
+    "elan",
+    "daim",
+    "jharal",
+    "renard roux",
+    "faisan de colchide",
+    "cerf hermione",
+    "loup gris",
+    "sanglier",
+    "chevreuil",
+    "jaguar",
+    "taruca"
+  ]
+}

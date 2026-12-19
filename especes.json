@@ -1,0 +1,632 @@
+{
+ "alligator d'amerique": {
+  "argent": 226.0,
+  "or": 378.0,
+  "diamant": 492.0
+ },
+ "antilope cervicapre": {
+  "argent": 71.8,
+  "or": 106.35,
+  "diamant": 132.26
+ },
+ "antilope d'amerique": {
+  "argent": 36.65,
+  "or": 77.42,
+  "diamant": 108.0
+ },
+ "antilope nilgaut": {
+  "argent": 69.17,
+  "or": 83.87,
+  "diamant": 94.89
+ },
+ "banteng": {
+  "argent": 71.77,
+  "or": 109.04,
+  "diamant": 137.0
+ },
+ "barasinga": {
+  "argent": 95.88,
+  "or": 170.26,
+  "diamant": 226.05
+ },
+ "bernache du canada": {
+  "argent": 4.4,
+  "or": 6.8,
+  "diamant": 8.59
+ },
+ "bison d'europe": {
+  "argent": 86.53,
+  "or": 110.01,
+  "diamant": 127.62
+ },
+ "bison des bois": {
+  "argent": 96.76,
+  "or": 131.75,
+  "diamant": 158.0
+ },
+ "bison des plaines": {
+  "argent": 117.73,
+  "or": 155.31,
+  "diamant": 183.5
+ },
+ "blaireau europeen": {
+  "argent": 9.0,
+  "or": 13.0,
+  "diamant": 16.0
+ },
+ "bouquetin iberique beceite": {
+  "argent": 78.01,
+  "or": 142.93,
+  "diamant": 191.63
+ },
+ "bouquetin iberique du sud-est": {
+  "argent": 49.73,
+  "or": 72.56,
+  "diamant": 89.68
+ },
+ "bouquetin iberique gredos": {
+  "argent": 54.34,
+  "or": 80.53,
+  "diamant": 100.17
+ },
+ "bouquetin iberique ronda": {
+  "argent": 69.29,
+  "or": 91.4,
+  "diamant": 107.98
+ },
+ "buffle du cap": {
+  "argent": 73.3,
+  "or": 117.9,
+  "diamant": 151.35
+ },
+ "buffle des marais": {
+  "argent": 84.27,
+  "or": 131.85,
+  "diamant": 167.54
+ },
+ "becasse des bois eurasienne": {
+  "argent": 25.84,
+  "or": 34.52,
+  "diamant": 41.03
+ },
+ "caille des chaumes": {
+  "argent": 98.0,
+  "or": 114.0,
+  "diamant": 126.0
+ },
+ "canard arlequin": {
+  "argent": 5.34,
+  "or": 6.42,
+  "diamant": 7.23
+ },
+ "canard branchu": {
+  "argent": 460.0,
+  "or": 580.0,
+  "diamant": 670.0
+ },
+ "canard chipeau": {
+  "argent": 700.0,
+  "or": 900.0,
+  "diamant": 1050.0
+ },
+ "canard pilet": {
+  "argent": 620.0,
+  "or": 860.0,
+  "diamant": 1040.0
+ },
+ "canard siffleur": {
+  "argent": 590.0,
+  "or": 770.0,
+  "diamant": 905
+ },
+ "canaroie semipalmee": {
+  "argent": 1.76,
+  "or": 2.48,
+  "diamant": 3.02
+ },
+ "capybara": {
+  "argent": 42,
+  "or": 56,
+  "diamant": 66.5
+ },
+ "caribou de grant": {
+  "argent": 152.53,
+  "or": 311.21,
+  "diamant": 430.23
+ },
+ "caribou des bois": {
+  "argent": 152.53,
+  "or": 311.21,
+  "diamant": 430.23
+ },
+ "castor du canada": {
+  "argent": 19.2,
+  "or": 25.6,
+  "diamant": 30.4
+ },
+ "caiman noir": {
+  "argent": 244.0,
+  "or": 372.0,
+  "diamant": 468.0
+ },
+ "cerf axis": {
+  "argent": 72.83,
+  "or": 155.38,
+  "diamant": 217.29
+ },
+ "cerf cochon": {
+  "argent": 49.45,
+  "or": 83.3,
+  "diamant": 108.68
+ },
+ "cerf hermione": {
+  "argent": 98.19,
+  "or": 220.34,
+  "diamant": 311.94
+ },
+ "cerf rusa": {
+  "argent": 64.62,
+  "or": 112.71,
+  "diamant": 148.78
+ },
+ "cerf sika": {
+  "argent": 53.29,
+  "or": 136.4,
+  "diamant": 198.74
+ },
+ "cerf de virginie": {
+  "argent": 112.05,
+  "or": 193.79,
+  "diamant": 255.09
+ },
+ "cerf elaphe": {
+  "argent": 90.5,
+  "or": 182.25,
+  "diamant": 251.07
+ },
+ "cerf a queue noire": {
+  "argent": 76.92,
+  "or": 134.44,
+  "diamant": 177.58
+ },
+ "chacal a flancs rayes": {
+  "argent": 16.75,
+  "or": 23.8,
+  "diamant": 29.1
+ },
+ "chamois": {
+  "argent": 30.84,
+  "or": 46.36,
+  "diamant": 58.0
+ },
+ "chevreuil": {
+  "argent": 41.04,
+  "or": 64.37,
+  "diamant": 81.86
+ },
+ "chien viverrin": {
+  "argent": 4.4,
+  "or": 7.2,
+  "diamant": 9.29
+ },
+ "chevre marronne": {
+  "argent": 89.44,
+  "or": 157.6,
+  "diamant": 208.71
+ },
+ "chevre des rocheuses": {
+  "argent": 55.85,
+  "or": 71.48,
+  "diamant": 83.2
+ },
+ "coati des montagnes": {
+  "argent": 1.1,
+  "or": 1.3,
+  "diamant": 1.45
+ },
+ "colin de virginie": {
+  "argent": 154.0,
+  "or": 202.0,
+  "diamant": 238.0
+ },
+ "colvert": {
+  "argent": 9.96,
+  "or": 15.4,
+  "diamant": 19.62
+ },
+ "coyote": {
+  "argent": 38.36,
+  "or": 48.94,
+  "diamant": 56.87
+ },
+ "crocodile marin": {
+  "argent": 420.0,
+  "or": 760.0,
+  "diamant": 1015.0
+ },
+ "daim": {
+  "argent": 104.89,
+  "or": 187.81,
+  "diamant": 249.99
+ },
+ "dindon sauvage de l'est": {
+  "argent": 3.36,
+  "or": 4.08,
+  "diamant": 4.62
+ },
+ "dindon de merriam": {
+  "argent": 3.36,
+  "or": 4.08,
+  "diamant": 4.62
+ },
+ "dindon de rio grande": {
+  "argent": 3.36,
+  "or": 4.08,
+  "diamant": 4.62
+ },
+ "faisan de colchide": {
+  "argent": 9.1,
+  "or": 15.5,
+  "diamant": 20.29
+ },
+ "fuligule morillon": {
+  "argent": 704.0,
+  "or": 852.0,
+  "diamant": 963.0
+ },
+ "fuligule nyroca": {
+  "argent": 700.0,
+  "or": 900.0,
+  "diamant": 1050.0
+ },
+ "garrot a oeil d'or": {
+  "argent": 740.0,
+  "or": 1020.0,
+  "diamant": 1230.0
+ },
+ "gemsbok": {
+  "argent": 194.8,
+  "or": 276.4,
+  "diamant": 337.59
+ },
+ "gnou bleu": {
+  "argent": 21.6,
+  "or": 30.8,
+  "diamant": 37.69
+ },
+ "grand bharal": {
+  "argent": 67.37,
+  "or": 116.92,
+  "diamant": 154.08
+ },
+ "grand grison": {
+  "argent": 188.0,
+  "or": 284.0,
+  "diamant": 356.0
+ },
+ "grand tetras": {
+  "argent": 2.2,
+  "or": 3.6,
+  "diamant": 4.64
+ },
+ "grizzly": {
+  "argent": 52.6,
+  "or": 60.8,
+  "diamant": 66.94
+ },
+ "gelinotte des bois": {
+  "argent": 330.0,
+  "or": 390.0,
+  "diamant": 435.0
+ },
+ "jaguar": {
+  "argent": 35,
+  "or": 40,
+  "diamant": 43.75
+ },
+ "jharal": {
+  "argent": 61.23,
+  "or": 84.46,
+  "diamant": 101.87
+ },
+ "kangourou geant": {
+  "argent": 226.0,
+  "or": 378.0,
+  "diamant": 492.0
+ },
+ "lagopede alpin": {
+  "argent": 492.0,
+  "or": 616.0,
+  "diamant": 709.0
+ },
+ "lagopede d'ecosse": {
+  "argent": 57.0,
+  "or": 66.0,
+  "diamant": 72.75
+ },
+ "lagopede des saules": {
+  "argent": 506.0,
+  "or": 658.0,
+  "diamant": 772.0
+ },
+ "lapin d'amerique": {
+  "argent": 1.05,
+  "or": 1.58,
+  "diamant": 1.97
+ },
+ "lapin de garenne": {
+  "argent": 1.24,
+  "or": 1.92,
+  "diamant": 2.42
+ },
+ "lion": {
+  "argent": 38.0,
+  "or": 44.0,
+  "diamant": 48.5
+ },
+ "lievre antilope": {
+  "argent": 2.88,
+  "or": 4.85,
+  "diamant": 6.33
+ },
+ "lievre d'europe": {
+  "argent": 3.0,
+  "or": 5.0,
+  "diamant": 6.5
+ },
+ "lievre laineux": {
+  "argent": 1.74,
+  "or": 2.62,
+  "diamant": 3.28
+ },
+ "lievre variable": {
+  "argent": 2.8,
+  "or": 4.4,
+  "diamant": 5.62
+ },
+ "lievre de townsend": {
+  "argent": 2.88,
+  "or": 4.85,
+  "diamant": 6.33
+ },
+ "lievre des buissons": {
+  "argent": 2.36,
+  "or": 4.08,
+  "diamant": 5.37
+ },
+ "loup gris": {
+  "argent": 32.0,
+  "or": 36.0,
+  "diamant": 39.0
+ },
+ "loup iberique": {
+  "argent": 32.0,
+  "or": 36.0,
+  "diamant": 39.0
+ },
+ "lynx d'eurasie": {
+  "argent": 18.58,
+  "or": 23.78,
+  "diamant": 27.68
+ },
+ "lynx roux": {
+  "argent": 18.58,
+  "or": 23.78,
+  "diamant": 27.68
+ },
+ "lynx roux mexicain": {
+  "argent": 18.58,
+  "or": 23.78,
+  "diamant": 27.68
+ },
+ "marte des pins eurasienne": {
+  "argent": 124.0,
+  "or": 172.0,
+  "diamant": 208.0
+ },
+ "mouflon iberique": {
+  "argent": 97.01,
+  "or": 144.18,
+  "diamant": 179.56
+ },
+ "mouflon des montagnes rocheuses": {
+  "argent": 84.1,
+  "or": 148.57,
+  "diamant": 196.93
+ },
+ "mouflon du desert": {
+  "argent": 84.1,
+  "or": 148.57,
+  "diamant": 196.93
+ },
+ "muntjac indien": {
+  "argent": 25.25,
+  "or": 30.96,
+  "diamant": 35.24
+ },
+ "ocelot": {
+  "argent": 18.58,
+  "or": 23.78,
+  "diamant": 27.68
+ },
+ "oie cendree": {
+  "argent": 2.8,
+  "or": 3.4,
+  "diamant": 3.85
+ },
+ "oie de la toundra": {
+  "argent": 2.18,
+  "or": 2.74,
+  "diamant": 3.16
+ },
+ "oie des neiges": {
+  "argent": 2.8,
+  "or": 3.4,
+  "diamant": 3.85
+ },
+ "ours brun": {
+  "argent": 18.6,
+  "or": 23.8,
+  "diamant": 27.7
+ },
+ "ours noir": {
+  "argent": 14.4,
+  "or": 19.2,
+  "diamant": 22.8
+ },
+ "ours a lunettes": {
+  "argent": 9.6,
+  "or": 15.8,
+  "diamant": 20.45
+ },
+ "panthere des neiges": {
+  "argent": 22.0,
+  "or": 26.0,
+  "diamant": 29.0
+ },
+ "petit koudou": {
+  "argent": 107.83,
+  "or": 132.86,
+  "diamant": 151.64
+ },
+ "phacochere": {
+  "argent": 24.6,
+  "or": 43.8,
+  "diamant": 58.19
+ },
+ "porc sauvage": {
+  "argent": 37.5,
+  "or": 98.5,
+  "diamant": 144.25
+ },
+ "porte-musc": {
+  "argent": 60.0,
+  "or": 168.0,
+  "diamant": 249.0
+ },
+ "puma": {
+  "argent": 32.0,
+  "or": 36.0,
+  "diamant": 39.0
+ },
+ "pecari a collier": {
+  "argent": 37.5,
+  "or": 98.5,
+  "diamant": 144.25
+ },
+ "raton laveur commun": {
+  "argent": 5.0,
+  "or": 9.0,
+  "diamant": 12.0
+ },
+ "renard gris": {
+  "argent": 3.84,
+  "or": 5.32,
+  "diamant": 6.43
+ },
+ "renard roux": {
+  "argent": 4.66,
+  "or": 10.03,
+  "diamant": 14.05
+ },
+ "renard du tibet": {
+  "argent": 3.36,
+  "or": 5.08,
+  "diamant": 6.37
+ },
+ "renne d'europe": {
+  "argent": 152.53,
+  "or": 311.21,
+  "diamant": 430.23
+ },
+ "sambar": {
+  "argent": 67.92,
+  "or": 124.21,
+  "diamant": 166.43
+ },
+ "sanglier": {
+  "argent": 37.5,
+  "or": 98.5,
+  "diamant": 144.25
+ },
+ "sarcelle cannelle": {
+  "argent": 3.36,
+  "or": 4.08,
+  "diamant": 4.62
+ },
+ "sarcelle d'hiver": {
+  "argent": 312.0,
+  "or": 336.0,
+  "diamant": 354.0
+ },
+ "sarcelle a ailes vertes": {
+  "argent": 340.0,
+  "or": 420.0,
+  "diamant": 480.0
+ },
+ "springbok": {
+  "argent": 36.46,
+  "or": 60.51,
+  "diamant": 78.55
+ },
+ "tapir du bresil": {
+  "argent": 102.0,
+  "or": 126.0,
+  "diamant": 144.0
+ },
+ "taruca": {
+  "argent": 67.39,
+  "or": 86.97,
+  "diamant": 101.66
+ },
+ "tigre du bengale": {
+  "argent": 36.0,
+  "or": 48.0,
+  "diamant": 57.0
+ },
+ "tetras sombre": {
+  "argent": 88.0,
+  "or": 124.0,
+  "diamant": 151.0
+ },
+ "tetras-lyre": {
+  "argent": 85.0,
+  "or": 105.0,
+  "diamant": 120.0
+ },
+ "vigogne": {
+  "argent": 172.0,
+  "or": 196.0,
+  "diamant": 214.0
+ },
+ "vison d'amerique": {
+  "argent": 88.0,
+  "or": 124.0,
+  "diamant": 151.0
+ },
+ "wapiti de manitoba": {
+  "argent": 149.13,
+  "or": 325.38,
+  "diamant": 457.56
+ },
+ "wapiti de roosevelt": {
+  "argent": 128.7,
+  "or": 272.78,
+  "diamant": 380.84
+ },
+ "wapiti des rocheuses": {
+  "argent": 177.86,
+  "or": 351.32,
+  "diamant": 481.41
+ },
+ "yak sauvage": {
+  "argent": 174.6,
+  "or": 230.96,
+  "diamant": 273.23
+ },
+ "elan": {
+  "argent": 86.22,
+  "or": 194.09,
+  "diamant": 274.99
+ }
+}

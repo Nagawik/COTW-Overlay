@@ -1,0 +1,2747 @@
+{
+ "_note": "Liste officielle des animaux du jeu (traduction EN/FR fournie par l'utilisateur) : une entree par espece. 'hash' + 'hash_alt' = empreintes possibles de l'espece dans la sauvegarde (calculees a partir du nom anglais interne) ; 'icone' = nom du fichier d'icone sans '_frame.png' ; 'classe' = classe de l'animal (1 a 9). position_y = distance depuis le haut de l'ecran.",
+ "largeur_puce": 120,
+ "hauteur_puce": 22,
+ "position_y": 8,
+ "especes": [
+  {
+   "nom": "Alligator d'Amérique",
+   "hash": "0x62d65f6c",
+   "hash_alt": [
+    "0x906472ca"
+   ],
+   "icone": "AmericanAlligator",
+   "classe": 7,
+   "en": "American Alligator",
+   "pop": "alligator",
+   "seuils": [
+    226.0,
+    378.0,
+    492.0
+   ],
+   "ocr": [
+    "alligator damerique"
+   ]
+  },
+  {
+   "nom": "Antilope cervicapre",
+   "hash": "0xb871a796",
+   "hash_alt": [],
+   "icone": "Blackbuck",
+   "classe": 3,
+   "en": "Blackbuck",
+   "pop": "blackbuck",
+   "seuils": [
+    71.8,
+    106.35,
+    132.26
+   ],
+   "ocr": [
+    "antilope cervicapre"
+   ]
+  },
+  {
+   "nom": "Antilope d'Amérique",
+   "hash": "0xd13c558a",
+   "hash_alt": [
+    "0x757828ed"
+   ],
+   "icone": "Pronghorn",
+   "classe": 3,
+   "en": "Pronghorn",
+   "pop": "pronghorn",
+   "seuils": [
+    36.65,
+    77.42,
+    108.0
+   ],
+   "ocr": [
+    "antilope damerique"
+   ]
+  },
+  {
+   "nom": "Antilope nilgaut",
+   "hash": "0x06460c22",
+   "hash_alt": [],
+   "icone": "Nilgai",
+   "classe": 6,
+   "en": "Nilgai",
+   "pop": "nilgai",
+   "seuils": [
+    69.17,
+    83.87,
+    94.89
+   ],
+   "ocr": [
+    "antilope nilgaut"
+   ]
+  },
+  {
+   "nom": "Banteng",
+   "hash": "0x542fadca",
+   "hash_alt": [],
+   "icone": "Banteng",
+   "classe": 9,
+   "en": "Banteng",
+   "pop": "banteng",
+   "seuils": [
+    71.77,
+    109.04,
+    137.0
+   ],
+   "ocr": [
+    "banteng"
+   ]
+  },
+  {
+   "nom": "Barasinga",
+   "hash": "0x291be7b5",
+   "hash_alt": [],
+   "icone": "Barasingha",
+   "classe": 6,
+   "en": "Barasingha",
+   "pop": "barasingha",
+   "seuils": [
+    95.88,
+    170.26,
+    226.05
+   ],
+   "ocr": [
+    "barasinga"
+   ]
+  },
+  {
+   "nom": "Bernache du Canada",
+   "hash": "0xa44f84ad",
+   "hash_alt": [
+    "0xa3114817"
+   ],
+   "icone": "CanadaGoose",
+   "classe": 1,
+   "en": "Canada Goose",
+   "pop": "canadagoose",
+   "seuils": [
+    4.4,
+    6.8,
+    8.59
+   ],
+   "ocr": [
+    "bernache du canada"
+   ]
+  },
+  {
+   "nom": "Bison d'Europe",
+   "hash": "0x88c4ad78",
+   "hash_alt": [
+    "0xdea218b4",
+    "0x24324bb0",
+    "0x20f1ef67"
+   ],
+   "icone": "EuropeanBison",
+   "classe": 9,
+   "en": "European Bison",
+   "pop": "bison",
+   "seuils": [
+    86.53,
+    110.01,
+    127.62
+   ],
+   "ocr": [
+    "bison deurope"
+   ]
+  },
+  {
+   "nom": "Bison des bois",
+   "hash": "0x8fc6f2e5",
+   "hash_alt": [
+    "0xad2c59bd"
+   ],
+   "icone": "WoodBison",
+   "classe": 9,
+   "en": "Wood Bison",
+   "pop": "woodbison",
+   "seuils": [
+    96.76,
+    131.75,
+    158.0
+   ],
+   "ocr": [
+    "bison des bois"
+   ]
+  },
+  {
+   "nom": "Bison des plaines",
+   "hash": "0xca37b0cf",
+   "hash_alt": [
+    "0x866bbe8d"
+   ],
+   "icone": "PlainsBison",
+   "classe": 9,
+   "en": "Plains Bison",
+   "pop": "plainsbison",
+   "seuils": [
+    117.73,
+    155.31,
+    183.5
+   ],
+   "ocr": [
+    "bison des plaines"
+   ]
+  },
+  {
+   "nom": "Blaireau européen",
+   "hash": "0x52e7d949",
+   "hash_alt": [
+    "0xcb3bbc44"
+   ],
+   "icone": "EuropeanBadger",
+   "classe": 2,
+   "en": "European Badger",
+   "pop": "eurobadger",
+   "seuils": [
+    9.0,
+    13.0,
+    16.0
+   ],
+   "ocr": [
+    "blaireau europeen"
+   ]
+  },
+  {
+   "nom": "Bouquetin ibérique Beceite",
+   "hash": "0x857fdd8f",
+   "hash_alt": [
+    "0xed8a63f0"
+   ],
+   "icone": "BeceiteIbex",
+   "classe": 4,
+   "en": "Beceite Ibex",
+   "pop": "beceiteibex",
+   "seuils": [
+    78.01,
+    142.93,
+    191.63
+   ],
+   "ocr": [
+    "bouquetin iberique beceite"
+   ]
+  },
+  {
+   "nom": "Bouquetin ibérique du Sud-Est",
+   "hash": "0xfc25ddcd",
+   "hash_alt": [
+    "0x31d2ba87",
+    "0x68471c7f",
+    "0x1da06a47"
+   ],
+   "icone": "SoutheasternSpanishIbex",
+   "classe": 4,
+   "en": "Southeastern Spanish Ibex",
+   "pop": "southeasternibex",
+   "seuils": [
+    49.73,
+    72.56,
+    89.68
+   ],
+   "ocr": [
+    "bouquetin iberique du sudest"
+   ]
+  },
+  {
+   "nom": "Bouquetin ibérique Gredos",
+   "hash": "0x8684f136",
+   "hash_alt": [
+    "0x27665e32"
+   ],
+   "icone": "GredosIbex",
+   "classe": 4,
+   "en": "Gredos Ibex",
+   "pop": "gredosibex",
+   "seuils": [
+    54.34,
+    80.53,
+    100.17
+   ],
+   "ocr": [
+    "bouquetin iberique gredos"
+   ]
+  },
+  {
+   "nom": "Bouquetin ibérique Ronda",
+   "hash": "0x2d31aa5e",
+   "hash_alt": [
+    "0xbd04a200"
+   ],
+   "icone": "RondaIbex",
+   "classe": 4,
+   "en": "Ronda Ibex",
+   "pop": "rondaibex",
+   "seuils": [
+    69.29,
+    91.4,
+    107.98
+   ],
+   "ocr": [
+    "bouquetin iberique ronda"
+   ]
+  },
+  {
+   "nom": "Buffle des marais",
+   "hash": "0xb94696de",
+   "hash_alt": [
+    "0xd800f7d3"
+   ],
+   "icone": "WaterBuffalo",
+   "classe": 9,
+   "en": "Water Buffalo",
+   "pop": "waterbuffalo",
+   "seuils": [
+    84.27,
+    131.85,
+    167.54
+   ],
+   "ocr": [
+    "buffle des marais"
+   ]
+  },
+  {
+   "nom": "Buffle du cap",
+   "hash": "0x554ae1a8",
+   "hash_alt": [
+    "0x1256f5af"
+   ],
+   "icone": "CapeBuffalo",
+   "classe": 9,
+   "en": "Cape Buffalo",
+   "pop": "capebuffalo",
+   "seuils": [
+    73.3,
+    117.9,
+    151.35
+   ],
+   "ocr": [
+    "buffle du cap"
+   ]
+  },
+  {
+   "nom": "Bécasse des bois eurasienne",
+   "hash": "0x6887582d",
+   "hash_alt": [
+    "0x0e513630",
+    "0xe11916b9"
+   ],
+   "icone": "EurasianWoodcock",
+   "classe": 1,
+   "en": "Eurasian Woodcock",
+   "pop": "woodcock",
+   "seuils": [
+    25.84,
+    34.52,
+    41.03
+   ],
+   "ocr": [
+    "becasse des bois eurasienne"
+   ]
+  },
+  {
+   "nom": "Caille des chaumes",
+   "hash": "0xd7898e31",
+   "hash_alt": [
+    "0x4c13cba6"
+   ],
+   "icone": "StubbleQuail",
+   "classe": 1,
+   "en": "Stubble Quail",
+   "pop": "stubblequail",
+   "seuils": [
+    98.0,
+    114.0,
+    126.0
+   ],
+   "ocr": [
+    "caille des chaumes"
+   ]
+  },
+  {
+   "nom": "Canard arlequin",
+   "hash": "0x0e46b40b",
+   "hash_alt": [
+    "0xec729f73"
+   ],
+   "icone": "HarlequinDuck",
+   "classe": 1,
+   "en": "Harlequin Duck",
+   "pop": "harlequinduck",
+   "seuils": [
+    5.34,
+    6.42,
+    7.23
+   ],
+   "ocr": [
+    "canard arlequin"
+   ]
+  },
+  {
+   "nom": "Canard branchu",
+   "hash": "0x45256b10",
+   "hash_alt": [
+    "0xecc38efb"
+   ],
+   "icone": "WoodDuck",
+   "classe": 1,
+   "en": "Wood Duck",
+   "pop": "woodduck",
+   "seuils": [
+    460.0,
+    580.0,
+    670.0
+   ],
+   "ocr": [
+    "canard branchu"
+   ]
+  },
+  {
+   "nom": "Canard chipeau",
+   "hash": "0x24a1a0f9",
+   "hash_alt": [
+    "0xdb0e1ba4"
+   ],
+   "icone": "Gadwall",
+   "classe": 1,
+   "en": "Gadwall",
+   "pop": "gadwalli",
+   "seuils": [
+    700.0,
+    900.0,
+    1050.0
+   ],
+   "ocr": [
+    "canard chipeau"
+   ]
+  },
+  {
+   "nom": "Canard pilet",
+   "hash": "0xa1117b7c",
+   "hash_alt": [
+    "0x1973247a",
+    "0x2da27feb"
+   ],
+   "icone": "NorthernPintail",
+   "classe": 1,
+   "en": "Northern Pintail",
+   "pop": "pintail",
+   "seuils": [
+    620.0,
+    860.0,
+    1040.0
+   ],
+   "ocr": [
+    "canard pilet"
+   ]
+  },
+  {
+   "nom": "Canard siffleur",
+   "hash": "0x79c4ae65",
+   "hash_alt": [
+    "0xb4932cc0",
+    "0xe1007dea"
+   ],
+   "icone": "EurasianWigeon",
+   "classe": 1,
+   "en": "Eurasian Wigeon",
+   "pop": "eurasianwigeon",
+   "seuils": [
+    590.0,
+    770.0,
+    905
+   ],
+   "ocr": [
+    "canard siffleur"
+   ]
+  },
+  {
+   "nom": "Canaroie semi-palmée",
+   "hash": "0x02af5d62",
+   "hash_alt": [
+    "0xbc592f06"
+   ],
+   "icone": "MagpieGoose",
+   "classe": 1,
+   "en": "Magpie Goose",
+   "pop": "magpiegoose",
+   "seuils": [
+    1.76,
+    2.48,
+    3.02
+   ],
+   "ocr": [
+    "canaroie semipalmee"
+   ]
+  },
+  {
+   "nom": "Capybara",
+   "hash": "0x4022dd61",
+   "hash_alt": [],
+   "icone": "Capybara",
+   "classe": 4,
+   "en": "Capybara",
+   "pop": "capybara",
+   "seuils": [
+    42,
+    56,
+    66.5
+   ],
+   "ocr": [
+    "capybara"
+   ]
+  },
+  {
+   "nom": "Caribou de Grant",
+   "hash": "0x36e660d0",
+   "hash_alt": [
+    "0x633b7771",
+    "0xde0afdb6"
+   ],
+   "icone": "GrantCaribou",
+   "classe": 6,
+   "en": "Grant Caribou",
+   "pop": "caribou",
+   "seuils": [
+    152.53,
+    311.21,
+    430.23
+   ],
+   "ocr": [
+    "caribou de grant"
+   ]
+  },
+  {
+   "nom": "Caribou des bois",
+   "hash": "0xc1858f8f",
+   "hash_alt": [
+    "0x2ab5c0fb"
+   ],
+   "icone": "WoodlandCaribou",
+   "classe": 6,
+   "en": "Woodland Caribou",
+   "pop": "woodlandcaribou",
+   "seuils": [
+    152.53,
+    311.21,
+    430.23
+   ],
+   "ocr": [
+    "caribou des bois"
+   ]
+  },
+  {
+   "nom": "Castor du Canada",
+   "hash": "0x58bc879a",
+   "hash_alt": [
+    "0xd7818b39",
+    "0x8f12baa0",
+    "0x03bdbddf",
+    "0xfb9be630"
+   ],
+   "icone": "NorthAmericanBeaver",
+   "classe": 2,
+   "en": "North American Beaver",
+   "pop": "beaver",
+   "seuils": [
+    19.2,
+    25.6,
+    30.4
+   ],
+   "ocr": [
+    "castor du canada"
+   ]
+  },
+  {
+   "nom": "Caïman noir",
+   "hash": "0xbe64a0c4",
+   "hash_alt": [
+    "0xfcd104af",
+    "0xda42125d",
+    "0x27285e61"
+   ],
+   "icone": "BlackCaiman",
+   "classe": 7,
+   "en": "Black Caiman",
+   "pop": "caiman",
+   "seuils": [
+    244.0,
+    372.0,
+    468.0
+   ],
+   "ocr": [
+    "caiman noir"
+   ]
+  },
+  {
+   "nom": "Cerf axis",
+   "hash": "0x0862083d",
+   "hash_alt": [
+    "0xb805306e"
+   ],
+   "icone": "AxisDeer",
+   "classe": 3,
+   "en": "Axis Deer",
+   "pop": "axisdeer",
+   "seuils": [
+    72.83,
+    155.38,
+    217.29
+   ],
+   "ocr": [
+    "cerf axis"
+   ]
+  },
+  {
+   "nom": "Cerf cochon",
+   "hash": "0x84b3a5f3",
+   "hash_alt": [
+    "0x8795cc7b"
+   ],
+   "icone": "HogDeer",
+   "classe": 3,
+   "en": "Hog Deer",
+   "pop": "hogdeer",
+   "seuils": [
+    49.45,
+    83.3,
+    108.68
+   ],
+   "ocr": [
+    "cerf cochon"
+   ]
+  },
+  {
+   "nom": "Cerf de Virginie",
+   "hash": "0x6fa49ae8",
+   "hash_alt": [
+    "0xac58eda3"
+   ],
+   "icone": "WhitetailDeer",
+   "classe": 4,
+   "en": "Whitetail Deer",
+   "pop": "whitetaildeer",
+   "seuils": [
+    112.05,
+    193.79,
+    255.09
+   ],
+   "ocr": [
+    "cerf de virginie"
+   ]
+  },
+  {
+   "nom": "Cerf élaphe",
+   "hash": "0x94192ccc",
+   "hash_alt": [
+    "0xbda601ef"
+   ],
+   "icone": "RedDeer",
+   "classe": 6,
+   "en": "Red Deer",
+   "pop": "reddeer",
+   "seuils": [
+    90.5,
+    182.25,
+    251.07
+   ],
+   "ocr": [
+    "cerf elaphe"
+   ]
+  },
+  {
+   "nom": "Cerf hémione",
+   "hash": "0x62d55272",
+   "hash_alt": [
+    "0x3e604a6f"
+   ],
+   "icone": "MuleDeer",
+   "classe": 5,
+   "en": "Mule Deer",
+   "pop": "muledeer",
+   "seuils": [
+    98.19,
+    220.34,
+    311.94
+   ],
+   "ocr": [
+    "cerf hermione"
+   ]
+  },
+  {
+   "nom": "Cerf rusa",
+   "hash": "0xdf27bc70",
+   "hash_alt": [
+    "0xb0b37c76",
+    "0xc471457e",
+    "0x8264724f",
+    "0xdeb811f0"
+   ],
+   "icone": "JavanRusa",
+   "classe": 5,
+   "en": "Javan Rusa",
+   "pop": "javanrusa",
+   "seuils": [
+    64.62,
+    112.71,
+    148.78
+   ],
+   "ocr": [
+    "cerf rusa"
+   ]
+  },
+  {
+   "nom": "Cerf sika",
+   "hash": "0x70943169",
+   "hash_alt": [
+    "0xfea0a0d5"
+   ],
+   "icone": "SikaDeer",
+   "classe": 4,
+   "en": "Sika Deer",
+   "pop": "sikadeer",
+   "seuils": [
+    53.29,
+    136.4,
+    198.74
+   ],
+   "ocr": [
+    "cerf sika"
+   ]
+  },
+  {
+   "nom": "Cerf à queue noire",
+   "hash": "0x2e1fb219",
+   "hash_alt": [
+    "0x798eabbb"
+   ],
+   "icone": "BlacktailDeer",
+   "classe": 4,
+   "en": "Blacktail Deer",
+   "pop": "blacktaildeer",
+   "seuils": [
+    76.92,
+    134.44,
+    177.58
+   ],
+   "ocr": [
+    "cerf a queue noire"
+   ]
+  },
+  {
+   "nom": "Chacal à flancs rayés",
+   "hash": "0xd0f4fb9e",
+   "hash_alt": [
+    "0x7f95c7aa",
+    "0xcb45ac23",
+    "0x900a5e66",
+    "0xd343edd8",
+    "0xeeca39cf"
+   ],
+   "icone": "Side-stripedJackal",
+   "classe": 2,
+   "en": "Side-striped Jackal",
+   "pop": "sidestripedjackal",
+   "seuils": [
+    16.75,
+    23.8,
+    29.1
+   ],
+   "ocr": [
+    "chacal a flancs rayes"
+   ]
+  },
+  {
+   "nom": "Chamois",
+   "hash": "0x54ce3fd7",
+   "hash_alt": [],
+   "icone": "Chamois",
+   "classe": 3,
+   "en": "Chamois",
+   "pop": "chamois",
+   "seuils": [
+    30.84,
+    46.36,
+    58.0
+   ],
+   "ocr": [
+    "chamois"
+   ]
+  },
+  {
+   "nom": "Chèvre marronne",
+   "hash": "0xacd822ec",
+   "hash_alt": [
+    "0xf00524a9"
+   ],
+   "icone": "FeralGoat",
+   "classe": 3,
+   "en": "Feral Goat",
+   "pop": "feralgoat",
+   "seuils": [
+    89.44,
+    157.6,
+    208.71
+   ],
+   "ocr": [
+    "chevre marronne"
+   ]
+  },
+  {
+   "nom": "Chevreuil",
+   "hash": "0x80c1c0f7",
+   "hash_alt": [
+    "0x37e8b8b8"
+   ],
+   "icone": "RoeDeer",
+   "classe": 3,
+   "en": "Roe Deer",
+   "pop": "roedeer",
+   "seuils": [
+    41.04,
+    64.37,
+    81.86
+   ],
+   "ocr": [
+    "chevreuil"
+   ]
+  },
+  {
+   "nom": "Chien viverrin",
+   "hash": "0x3a4d2917",
+   "hash_alt": [
+    "0x403dacb9",
+    "0xe2e5f321"
+   ],
+   "icone": "RaccoonDog",
+   "classe": 2,
+   "en": "Raccoon Dog",
+   "pop": "raccoondog",
+   "seuils": [
+    4.4,
+    7.2,
+    9.29
+   ],
+   "ocr": [
+    "chien viverrin"
+   ]
+  },
+  {
+   "nom": "Chèvre des montagnes",
+   "hash": "0x39503c11",
+   "hash_alt": [
+    "0xa26a6f84"
+   ],
+   "icone": "MountainGoat",
+   "classe": 4,
+   "en": "Mountain Goat",
+   "pop": "mountaingoat",
+   "seuils": [
+    55.85,
+    71.48,
+    83.2
+   ],
+   "ocr": [
+    "chevre des rocheuses"
+   ]
+  },
+  {
+   "nom": "Coati des montagnes",
+   "hash": "0x834f6235",
+   "hash_alt": [
+    "0x6017a185",
+    "0xd65b9b8e",
+    "0xfa0018a1",
+    "0xa1a20a7e",
+    "0xb05b4ab8"
+   ],
+   "icone": "WesternMountainCoati",
+   "classe": 1,
+   "en": "Western Mountain Coati",
+   "pop": "coati",
+   "seuils": [
+    1.1,
+    1.3,
+    1.45
+   ],
+   "ocr": [
+    "coati des montagnes"
+   ]
+  },
+  {
+   "nom": "Colin de Virginie",
+   "hash": "0x6f80e086",
+   "hash_alt": [
+    "0xd517460c",
+    "0x2bbf7796"
+   ],
+   "icone": "BobwhiteQuail",
+   "classe": 1,
+   "en": "Bobwhite Quail",
+   "pop": "quail",
+   "seuils": [
+    154.0,
+    202.0,
+    238.0
+   ],
+   "ocr": [
+    "colin de virginie"
+   ]
+  },
+  {
+   "nom": "Colvert",
+   "hash": "0x2a384d93",
+   "hash_alt": [],
+   "icone": "Mallard",
+   "classe": 1,
+   "en": "Mallard",
+   "pop": "mallard",
+   "seuils": [
+    9.96,
+    15.4,
+    19.62
+   ],
+   "ocr": [
+    "colvert"
+   ]
+  },
+  {
+   "nom": "Coyote",
+   "hash": "0x73df6d15",
+   "hash_alt": [],
+   "icone": "Coyote",
+   "classe": 2,
+   "en": "Coyote",
+   "pop": "coyote",
+   "seuils": [
+    38.36,
+    48.94,
+    56.87
+   ],
+   "ocr": [
+    "coyote"
+   ]
+  },
+  {
+   "nom": "Crocodile marin",
+   "hash": "0x56054eba",
+   "hash_alt": [
+    "0xb3ead93e",
+    "0xe39d0419"
+   ],
+   "icone": "Crocodile",
+   "classe": 8,
+   "en": "Saltwater Crocodile",
+   "pop": "crocodile",
+   "seuils": [
+    420.0,
+    760.0,
+    1015.0
+   ],
+   "ocr": [
+    "crocodile marin"
+   ]
+  },
+  {
+   "nom": "Daim",
+   "hash": "0x5a127673",
+   "hash_alt": [
+    "0xcf3bea04"
+   ],
+   "icone": "FallowDeer",
+   "classe": 4,
+   "en": "Fallow Deer",
+   "pop": "fallowdeer",
+   "seuils": [
+    104.89,
+    187.81,
+    249.99
+   ],
+   "ocr": [
+    "daim"
+   ]
+  },
+  {
+   "nom": "Dindon de Merriam",
+   "hash": "0x73e5554e",
+   "hash_alt": [
+    "0x17189743",
+    "0x5d0fd1ad"
+   ],
+   "icone": "MerriamTurkey",
+   "classe": 1,
+   "en": "Merriam Turkey",
+   "pop": "turkey",
+   "seuils": [
+    3.36,
+    4.08,
+    4.62
+   ],
+   "ocr": [
+    "dindon de merriam"
+   ]
+  },
+  {
+   "nom": "Dindon de Rio Grande",
+   "hash": "0xf5d20992",
+   "hash_alt": [
+    "0x462c8f09",
+    "0x23903264",
+    "0xa4aaa0e6"
+   ],
+   "icone": "RioGrandeTurkey",
+   "classe": 1,
+   "en": "Rio Grande Turkey",
+   "pop": "turkey",
+   "seuils": [
+    3.36,
+    4.08,
+    4.62
+   ],
+   "ocr": [
+    "dindon de rio grande"
+   ]
+  },
+  {
+   "nom": "Dindon sauvage de l'Est",
+   "hash": "0xd025389e",
+   "hash_alt": [
+    "0x8b7165c3",
+    "0xd7730cad",
+    "0xa65e3191",
+    "0x7810114f"
+   ],
+   "icone": "EasternWildTurkey",
+   "classe": 1,
+   "en": "Eastern Wild Turkey",
+   "pop": "turkey",
+   "seuils": [
+    3.36,
+    4.08,
+    4.62
+   ],
+   "ocr": [
+    "dindon sauvage de lest"
+   ]
+  },
+  {
+   "nom": "Faisan de Colchide",
+   "hash": "0x6e3fc715",
+   "hash_alt": [
+    "0xc28d78a8",
+    "0xc72d50e6",
+    "0x60e0d040",
+    "0x49771301",
+    "0xcdfe7392",
+    "0x074ab8d5"
+   ],
+   "icone": "Ring-NeckedPheasant",
+   "classe": 1,
+   "en": "Ring-Necked Pheasant",
+   "pop": "pheasant",
+   "seuils": [
+    9.1,
+    15.5,
+    20.29
+   ],
+   "ocr": [
+    "faisan de colchide"
+   ]
+  },
+  {
+   "nom": "Fuligule morillon",
+   "hash": "0xb12a8f61",
+   "hash_alt": [
+    "0x7e5f6437"
+   ],
+   "icone": "TuftedDuck",
+   "classe": 1,
+   "en": "Tufted Duck",
+   "pop": "tuftedduck",
+   "seuils": [
+    704.0,
+    852.0,
+    963.0
+   ],
+   "ocr": [
+    "fuligule morillon"
+   ]
+  },
+  {
+   "nom": "Fuligule nyroca",
+   "hash": "0x901401ff",
+   "hash_alt": [
+    "0x31038a90"
+   ],
+   "icone": "FerruginousDuck",
+   "classe": 1,
+   "en": "Ferruginous Duck",
+   "pop": "ferruginousduck",
+   "seuils": [
+    700.0,
+    900.0,
+    1050.0
+   ],
+   "ocr": [
+    "fuligule nyroca"
+   ]
+  },
+  {
+   "nom": "Garrot à œil d'or",
+   "hash": "0xdf6f400c",
+   "hash_alt": [],
+   "icone": "Goldeneye",
+   "classe": 1,
+   "en": "Goldeneye",
+   "pop": "goldeneye",
+   "seuils": [
+    740.0,
+    1020.0,
+    1230.0
+   ],
+   "ocr": [
+    "garrot a oeil dor"
+   ]
+  },
+  {
+   "nom": "Gélinotte des bois",
+   "hash": "0x9180288c",
+   "hash_alt": [
+    "0x141b50fc"
+   ],
+   "icone": "HazelGrouse",
+   "classe": 1,
+   "en": "Hazel Grouse",
+   "pop": "hazelgrouse",
+   "seuils": [
+    330.0,
+    390.0,
+    435.0
+   ],
+   "ocr": [
+    "gelinotte des bois"
+   ]
+  },
+  {
+   "nom": "Gemsbok",
+   "hash": "0xb586653f",
+   "hash_alt": [],
+   "icone": "Gemsbok",
+   "classe": 6,
+   "en": "Gemsbok",
+   "pop": "gemsbok",
+   "seuils": [
+    194.8,
+    276.4,
+    337.59
+   ],
+   "ocr": [
+    "gemsbok"
+   ]
+  },
+  {
+   "nom": "Gnou bleu",
+   "hash": "0xb815baae",
+   "hash_alt": [
+    "0x068aa18c"
+   ],
+   "icone": "BlueWildebeest",
+   "classe": 6,
+   "en": "Blue Wildebeest",
+   "pop": "bluewildebeest",
+   "seuils": [
+    21.6,
+    30.8,
+    37.69
+   ],
+   "ocr": [
+    "gnou bleu"
+   ]
+  },
+  {
+   "nom": "Grand bharal",
+   "hash": "0x31ffc931",
+   "hash_alt": [
+    "0x001fe2b6"
+   ],
+   "icone": "BlueSheep",
+   "classe": 4,
+   "en": "Blue Sheep",
+   "pop": "bluesheep",
+   "seuils": [
+    67.37,
+    116.92,
+    154.08
+   ],
+   "ocr": [
+    "grand bharal"
+   ]
+  },
+  {
+   "nom": "Grand grison",
+   "hash": "0x10716cb7",
+   "hash_alt": [
+    "0x82e893d4",
+    "0x9d3b0f5f"
+   ],
+   "icone": "GreaterGrison",
+   "classe": 1,
+   "en": "Greater Grison",
+   "pop": "grison",
+   "seuils": [
+    188.0,
+    284.0,
+    356.0
+   ],
+   "ocr": [
+    "grand grison"
+   ]
+  },
+  {
+   "nom": "Grand tétras",
+   "hash": "0x1ee0c260",
+   "hash_alt": [
+    "0x239caf1e",
+    "0xde2d65ee"
+   ],
+   "icone": "WesternCapercaillie",
+   "classe": 1,
+   "en": "Western Capercaillie",
+   "pop": "westerncapercaillie",
+   "seuils": [
+    2.2,
+    3.6,
+    4.64
+   ],
+   "ocr": [
+    "grand tetras"
+   ]
+  },
+  {
+   "nom": "Grizzly",
+   "hash": "0x7f95cfc9",
+   "hash_alt": [
+    "0x9946c8d7"
+   ],
+   "icone": "GrizzlyBear",
+   "classe": 8,
+   "en": "Grizzly Bear",
+   "pop": "grizzlybear",
+   "seuils": [
+    52.6,
+    60.8,
+    66.94
+   ],
+   "ocr": [
+    "grizzly"
+   ]
+  },
+  {
+   "nom": "Jaguar",
+   "hash": "0xf4d1a082",
+   "hash_alt": [],
+   "icone": "Jaguar",
+   "classe": 6,
+   "en": "Jaguar",
+   "pop": "jaguar",
+   "seuils": [
+    35,
+    40,
+    43.75
+   ],
+   "ocr": [
+    "jaguar"
+   ]
+  },
+  {
+   "nom": "Jharal",
+   "hash": "0x902f4c4a",
+   "hash_alt": [
+    "0x01b6cc20"
+   ],
+   "icone": "Tahr",
+   "classe": 4,
+   "en": "Tahr",
+   "pop": "tahr",
+   "seuils": [
+    61.23,
+    84.46,
+    101.87
+   ],
+   "ocr": [
+    "jharal"
+   ]
+  },
+  {
+   "nom": "Kangourou géant",
+   "hash": "0xa4fc6111",
+   "hash_alt": [
+    "0x0db4dcbf",
+    "0x09d39ed0",
+    "0x04e61da3",
+    "0xa5d6999d",
+    "0x1db346eb",
+    "0xbea88556",
+    "0x6f7c1a53",
+    "0x4c572eb8"
+   ],
+   "icone": "Kangaroo",
+   "classe": 4,
+   "en": "Eastern Gray Kangaroo",
+   "pop": "kangaroo",
+   "seuils": [
+    226.0,
+    378.0,
+    492.0
+   ],
+   "ocr": [
+    "kangourou geant"
+   ]
+  },
+  {
+   "nom": "Lagopède alpin",
+   "hash": "0xb66359ff",
+   "hash_alt": [
+    "0xd44c7a90"
+   ],
+   "icone": "RockPtarmigan",
+   "classe": 1,
+   "en": "Rock Ptarmigan",
+   "pop": "willowptarmigan",
+   "seuils": [
+    492.0,
+    616.0,
+    709.0
+   ],
+   "ocr": [
+    "lagopede alpin"
+   ]
+  },
+  {
+   "nom": "Lagopède d'Écosse",
+   "hash": "0xb73123d4",
+   "hash_alt": [
+    "0x58db3520"
+   ],
+   "icone": "RedGrouse",
+   "classe": 1,
+   "en": "Red Grouse",
+   "pop": "redgrouse",
+   "seuils": [
+    57.0,
+    66.0,
+    72.75
+   ],
+   "ocr": [
+    "lagopede decosse"
+   ]
+  },
+  {
+   "nom": "Lagopède des saules",
+   "hash": "0x82b2daab",
+   "hash_alt": [
+    "0xb2978d20"
+   ],
+   "icone": "WillowPtarmigan",
+   "classe": 1,
+   "en": "Willow Ptarmigan",
+   "pop": "willowptarmigan",
+   "seuils": [
+    506.0,
+    658.0,
+    772.0
+   ],
+   "ocr": [
+    "lagopede des saules"
+   ]
+  },
+  {
+   "nom": "Lapin d'Amérique",
+   "hash": "0xa8030fb8",
+   "hash_alt": [
+    "0x015a2f57",
+    "0x77338086",
+    "0xb4d48d11",
+    "0x545f0f13"
+   ],
+   "icone": "EasternCottontailRabbit",
+   "classe": 1,
+   "en": "Eastern Cottontail Rabbit",
+   "pop": "ectrabbit",
+   "seuils": [
+    1.05,
+    1.58,
+    1.97
+   ],
+   "ocr": [
+    "lapin damerique"
+   ]
+  },
+  {
+   "nom": "Lapin de garenne",
+   "hash": "0xed4f6c9b",
+   "hash_alt": [
+    "0x15501e16"
+   ],
+   "icone": "EuropeanRabbit",
+   "classe": 1,
+   "en": "European Rabbit",
+   "pop": "eurorabbit",
+   "seuils": [
+    1.24,
+    1.92,
+    2.42
+   ],
+   "ocr": [
+    "lapin de garenne"
+   ]
+  },
+  {
+   "nom": "Lièvre antilope",
+   "hash": "0x42abc189",
+   "hash_alt": [
+    "0x16391679",
+    "0x8a2e5db1"
+   ],
+   "icone": "AntelopeJackrabbit",
+   "classe": 1,
+   "en": "Antelope Jackrabbit",
+   "pop": "antilopejackrabbit",
+   "seuils": [
+    2.88,
+    4.85,
+    6.33
+   ],
+   "ocr": [
+    "lievre antilope"
+   ]
+  },
+  {
+   "nom": "Lièvre d'Europe",
+   "hash": "0x628e69ba",
+   "hash_alt": [
+    "0x418e8455"
+   ],
+   "icone": "EuropeanHare",
+   "classe": 1,
+   "en": "European Hare",
+   "pop": "europeanhare",
+   "seuils": [
+    3.0,
+    5.0,
+    6.5
+   ],
+   "ocr": [
+    "lievre deurope"
+   ]
+  },
+  {
+   "nom": "Lièvre de Townsend",
+   "hash": "0x15998977",
+   "hash_alt": [
+    "0xf341611a",
+    "0x5c509568",
+    "0x48de58c6",
+    "0x8a2e5db1"
+   ],
+   "icone": "White-tailedJackrabbit",
+   "classe": 1,
+   "en": "White-tailed Jackrabbit",
+   "pop": "jackrabbit",
+   "seuils": [
+    2.88,
+    4.85,
+    6.33
+   ],
+   "ocr": [
+    "lievre de townsend"
+   ]
+  },
+  {
+   "nom": "Lièvre laineux",
+   "hash": "0x6c2cf4fa",
+   "hash_alt": [
+    "0xb0cfb88e",
+    "0x559ff4ea",
+    "0x9924f13d"
+   ],
+   "icone": "WoollyHare",
+   "classe": 1,
+   "en": "Woolly Hare",
+   "pop": "woollyhare",
+   "seuils": [
+    1.74,
+    2.62,
+    3.28
+   ],
+   "ocr": [
+    "lievre laineux"
+   ]
+  },
+  {
+   "nom": "Lièvre variable",
+   "hash": "0x27e3277c",
+   "hash_alt": [
+    "0xa6b93f9d"
+   ],
+   "icone": "MountainHare",
+   "classe": 1,
+   "en": "Mountain Hare",
+   "pop": "mountainhare",
+   "seuils": [
+    2.8,
+    4.4,
+    5.62
+   ],
+   "ocr": [
+    "lievre variable"
+   ]
+  },
+  {
+   "nom": "Lion",
+   "hash": "0x7fd085e4",
+   "hash_alt": [],
+   "icone": "Lion",
+   "classe": 9,
+   "en": "Lion",
+   "pop": "lion",
+   "seuils": [
+    38.0,
+    44.0,
+    48.5
+   ],
+   "ocr": [
+    "lion"
+   ]
+  },
+  {
+   "nom": "Lièvre des buissons",
+   "hash": "0xa17b68cd",
+   "hash_alt": [
+    "0x8164e6d0"
+   ],
+   "icone": "ScrubHare",
+   "classe": 1,
+   "en": "Scrub Hare",
+   "pop": "scrubhare",
+   "seuils": [
+    2.36,
+    4.08,
+    5.37
+   ],
+   "ocr": [
+    "lievre des buissons"
+   ]
+  },
+  {
+   "nom": "Loup gris",
+   "hash": "0x3782eaaa",
+   "hash_alt": [
+    "0x6ac165ed",
+    "0x92388359",
+    "0x095842ca"
+   ],
+   "icone": "GrayWolf",
+   "classe": 6,
+   "en": "Gray Wolf",
+   "pop": "greywolf",
+   "seuils": [
+    32.0,
+    36.0,
+    39.0
+   ],
+   "ocr": [
+    "loup gris"
+   ]
+  },
+  {
+   "nom": "Loup ibérique",
+   "hash": "0xe9758756",
+   "hash_alt": [
+    "0x39c0129f"
+   ],
+   "icone": "IberianWolf",
+   "classe": 6,
+   "en": "Iberian Wolf",
+   "pop": "iberianwolf",
+   "seuils": [
+    32.0,
+    36.0,
+    39.0
+   ],
+   "ocr": [
+    "loup iberique"
+   ]
+  },
+  {
+   "nom": "Lynx d'Eurasie",
+   "hash": "0x4c93fe94",
+   "hash_alt": [
+    "0xb69c2515",
+    "0xaa831e6b"
+   ],
+   "icone": "EurasianLynx",
+   "classe": 3,
+   "en": "Eurasian Lynx",
+   "pop": "lynx",
+   "seuils": [
+    18.58,
+    23.78,
+    27.68
+   ],
+   "ocr": [
+    "lynx deurasie"
+   ]
+  },
+  {
+   "nom": "Lynx roux",
+   "hash": "0x0ca63bcb",
+   "hash_alt": [],
+   "icone": "Bobcat",
+   "classe": 2,
+   "en": "Bobcat",
+   "pop": "bobcat",
+   "seuils": [
+    18.58,
+    23.78,
+    27.68
+   ],
+   "ocr": [
+    "lynx roux"
+   ]
+  },
+  {
+   "nom": "Lynx roux mexicain",
+   "hash": "0x0522b2ea",
+   "hash_alt": [
+    "0xd6db9365",
+    "0x0ca63bcb"
+   ],
+   "icone": "MexicanBobcat",
+   "classe": 2,
+   "en": "Mexican Bobcat",
+   "pop": "bobcat",
+   "seuils": [
+    18.58,
+    23.78,
+    27.68
+   ],
+   "ocr": [
+    "lynx roux mexicain"
+   ]
+  },
+  {
+   "nom": "Martre des pins eurasienne",
+   "hash": "0xb2f3afb1",
+   "hash_alt": [
+    "0x2824ece8",
+    "0xe687486c",
+    "0x14636585"
+   ],
+   "icone": "EurasianPineMarten",
+   "classe": 1,
+   "en": "Eurasian Pine Marten",
+   "pop": "pinemarten",
+   "seuils": [
+    124.0,
+    172.0,
+    208.0
+   ],
+   "ocr": [
+    "marte des pins eurasienne"
+   ]
+  },
+  {
+   "nom": "Mouflon d'Amérique (désert / Rocheuses)",
+   "hash": "0xa48608c8",
+   "hash_alt": [
+    "0xf066dcc8",
+    "0xfc3fdb9e",
+    "0x31edfb02",
+    "0x6a763093"
+   ],
+   "icone": "DesertBighornSheep",
+   "classe": 5,
+   "en": "Bighorn Sheep (Desert / Rocky Mountain)",
+   "pop": "bighornsheep",
+   "seuils": [
+    84.1,
+    148.57,
+    196.93
+   ],
+   "ocr": [
+    "mouflon des montagnes rocheuses",
+    "mouflon du desert"
+   ]
+  },
+  {
+   "nom": "Mouflon ibérique",
+   "hash": "0x77f31895",
+   "hash_alt": [
+    "0xe476f1c9"
+   ],
+   "icone": "IberianMouflon",
+   "classe": 4,
+   "en": "Iberian Mouflon",
+   "pop": "iberianmufflon",
+   "seuils": [
+    97.01,
+    144.18,
+    179.56
+   ],
+   "ocr": [
+    "mouflon iberique"
+   ]
+  },
+  {
+   "nom": "Muntjac indien",
+   "hash": "0xd8920f8b",
+   "hash_alt": [
+    "0xf1af80f8",
+    "0x443897e8",
+    "0xc532f473",
+    "0x30cb0702"
+   ],
+   "icone": "NorthernRedMuntjac",
+   "classe": 2,
+   "en": "Northern Red Muntjac",
+   "pop": "muntjac",
+   "seuils": [
+    25.25,
+    30.96,
+    35.24
+   ],
+   "ocr": [
+    "muntjac indien"
+   ]
+  },
+  {
+   "nom": "Ocelot",
+   "hash": "0x0be244ba",
+   "hash_alt": [],
+   "icone": "Ocelot",
+   "classe": 2,
+   "en": "Ocelot",
+   "pop": "ocelot",
+   "seuils": [
+    18.58,
+    23.78,
+    27.68
+   ],
+   "ocr": [
+    "ocelot"
+   ]
+  },
+  {
+   "nom": "Oie cendrée",
+   "hash": "0xc82bdb1f",
+   "hash_alt": [
+    "0x6d6f0aad",
+    "0xe4bd4dd8",
+    "0xdeb60264"
+   ],
+   "icone": "GreylagGoose",
+   "classe": 1,
+   "en": "Greylag Goose",
+   "pop": "greylaggoose",
+   "seuils": [
+    2.8,
+    3.4,
+    3.85
+   ],
+   "ocr": [
+    "oie cendree"
+   ]
+  },
+  {
+   "nom": "Oie de la toundra",
+   "hash": "0x540bc8cc",
+   "hash_alt": [
+    "0xa5eb1332",
+    "0x0aebc3d7",
+    "0x4eb8800a"
+   ],
+   "icone": "TundraBeanGoose",
+   "classe": 1,
+   "en": "Tundra Bean Goose",
+   "pop": "tundrabeangoose",
+   "seuils": [
+    2.18,
+    2.74,
+    3.16
+   ],
+   "ocr": [
+    "oie de la toundra"
+   ]
+  },
+  {
+   "nom": "Oie des neiges",
+   "hash": "0x6b98e6d1",
+   "hash_alt": [
+    "0x58333386"
+   ],
+   "icone": "SnowGoose",
+   "classe": 1,
+   "en": "Snow Goose",
+   "pop": "snowgoose",
+   "seuils": [
+    2.8,
+    3.4,
+    3.85
+   ],
+   "ocr": [
+    "oie des neiges"
+   ]
+  },
+  {
+   "nom": "Ours brun",
+   "hash": "0x144582ae",
+   "hash_alt": [
+    "0x313544f8",
+    "0x58b2c423",
+    "0xe3023f99"
+   ],
+   "icone": "EurasianBrownBear",
+   "classe": 7,
+   "en": "Eurasian Brown Bear",
+   "pop": "brownbear",
+   "seuils": [
+    18.6,
+    23.8,
+    27.7
+   ],
+   "ocr": [
+    "ours brun"
+   ]
+  },
+  {
+   "nom": "Ours noir",
+   "hash": "0x11295793",
+   "hash_alt": [
+    "0x0733f27e"
+   ],
+   "icone": "BlackBear",
+   "classe": 7,
+   "en": "Black Bear",
+   "pop": "blackbear",
+   "seuils": [
+    14.4,
+    19.2,
+    22.8
+   ],
+   "ocr": [
+    "ours noir"
+   ]
+  },
+  {
+   "nom": "Ours à lunettes",
+   "hash": "0xc157a31f",
+   "hash_alt": [
+    "0xc62887eb"
+   ],
+   "icone": "SpectacledBear",
+   "classe": 6,
+   "en": "Spectacled Bear",
+   "pop": "spectacledbear",
+   "seuils": [
+    9.6,
+    15.8,
+    20.45
+   ],
+   "ocr": [
+    "ours a lunettes"
+   ]
+  },
+  {
+   "nom": "Panthère des neiges",
+   "hash": "0xca7b9ac0",
+   "hash_alt": [
+    "0x641f31e7",
+    "0x419e189f"
+   ],
+   "icone": "SnowLeopard",
+   "classe": 4,
+   "en": "Snow Leopard",
+   "pop": "snowleopard",
+   "seuils": [
+    22.0,
+    26.0,
+    29.0
+   ],
+   "ocr": [
+    "panthere des neiges"
+   ]
+  },
+  {
+   "nom": "Pécari à collier",
+   "hash": "0x2a02ef08",
+   "hash_alt": [
+    "0xee203a14",
+    "0xd99e9303"
+   ],
+   "icone": "CollaredPeccary",
+   "classe": 3,
+   "en": "Collared Peccary",
+   "pop": "peccary",
+   "seuils": [
+    37.5,
+    98.5,
+    144.25
+   ],
+   "ocr": [
+    "pecari a collier"
+   ]
+  },
+  {
+   "nom": "Petit koudou",
+   "hash": "0x2c1572cf",
+   "hash_alt": [
+    "0xc007f6d5"
+   ],
+   "icone": "LesserKudu",
+   "classe": 4,
+   "en": "Lesser Kudu",
+   "pop": "lesserkudu",
+   "seuils": [
+    107.83,
+    132.86,
+    151.64
+   ],
+   "ocr": [
+    "petit koudou"
+   ]
+  },
+  {
+   "nom": "Phacochère",
+   "hash": "0x472ae1e1",
+   "hash_alt": [],
+   "icone": "Warthog",
+   "classe": 4,
+   "en": "Warthog",
+   "pop": "warthog",
+   "seuils": [
+    24.6,
+    43.8,
+    58.19
+   ],
+   "ocr": [
+    "phacochere"
+   ]
+  },
+  {
+   "nom": "Porc sauvage",
+   "hash": "0x1d904858",
+   "hash_alt": [
+    "0xaa3f3a10",
+    "0xf757fadb",
+    "0x224e8b67",
+    "0x61fd5832",
+    "0x7e212266"
+   ],
+   "icone": "FeralPig",
+   "classe": 5,
+   "en": "Feral Pig / Wild Hog",
+   "pop": "feralpig",
+   "seuils": [
+    37.5,
+    98.5,
+    144.25
+   ],
+   "ocr": [
+    "porc sauvage"
+   ]
+  },
+  {
+   "nom": "Porte-musc",
+   "hash": "0x79742bf4",
+   "hash_alt": [
+    "0x4ca21b59",
+    "0xe93e5e8d",
+    "0x02257289"
+   ],
+   "icone": "SiberianMuskDeer",
+   "classe": 2,
+   "en": "Siberian Musk Deer",
+   "pop": "muskdeer",
+   "seuils": [
+    60.0,
+    168.0,
+    249.0
+   ],
+   "ocr": [
+    "portemusc"
+   ]
+  },
+  {
+   "nom": "Puma",
+   "hash": "0xbd46ce4b",
+   "hash_alt": [
+    "0x527372a8",
+    "0x92a4b2c8"
+   ],
+   "icone": "Puma",
+   "classe": 5,
+   "en": "Puma / Mountain Lion",
+   "pop": "puma",
+   "seuils": [
+    32.0,
+    36.0,
+    39.0
+   ],
+   "ocr": [
+    "puma"
+   ]
+  },
+  {
+   "nom": "Raton laveur commun",
+   "hash": "0xfbd434bf",
+   "hash_alt": [
+    "0x542eccd3",
+    "0x5b6650d2"
+   ],
+   "icone": "CommonRaccoon",
+   "classe": 2,
+   "en": "Common Raccoon",
+   "pop": "raccoon",
+   "seuils": [
+    5.0,
+    9.0,
+    12.0
+   ],
+   "ocr": [
+    "raton laveur commun"
+   ]
+  },
+  {
+   "nom": "Renard du Tibet",
+   "hash": "0xbbdef8ed",
+   "hash_alt": [
+    "0xeaecfdef"
+   ],
+   "icone": "TibetanFox",
+   "classe": 2,
+   "en": "Tibetan Fox",
+   "pop": "tibetanfox",
+   "seuils": [
+    3.36,
+    5.08,
+    6.37
+   ],
+   "ocr": [
+    "renard du tibet"
+   ]
+  },
+  {
+   "nom": "Renard gris",
+   "hash": "0xc20017bb",
+   "hash_alt": [
+    "0xafd3f32e",
+    "0x9fa92251",
+    "0xad4c7d5b"
+   ],
+   "icone": "GrayFox",
+   "classe": 2,
+   "en": "Gray Fox",
+   "pop": "grayfox",
+   "seuils": [
+    3.84,
+    5.32,
+    6.43
+   ],
+   "ocr": [
+    "renard gris"
+   ]
+  },
+  {
+   "nom": "Renard roux",
+   "hash": "0x6ebb0223",
+   "hash_alt": [
+    "0xb161416f"
+   ],
+   "icone": "RedFox",
+   "classe": 2,
+   "en": "Red Fox",
+   "pop": "redfox",
+   "seuils": [
+    4.66,
+    10.03,
+    14.05
+   ],
+   "ocr": [
+    "renard roux"
+   ]
+  },
+  {
+   "nom": "Renne d'Europe",
+   "hash": "0x2b15cd2b",
+   "hash_alt": [
+    "0x3d5e0c88",
+    "0x04b6ed6a"
+   ],
+   "icone": "MountainReindeer",
+   "classe": 6,
+   "en": "Mountain Reindeer",
+   "pop": "reindeer",
+   "seuils": [
+    152.53,
+    311.21,
+    430.23
+   ],
+   "ocr": [
+    "renne deurope"
+   ]
+  },
+  {
+   "nom": "Sambar",
+   "hash": "0xdcf9d609",
+   "hash_alt": [
+    "0x161deb4a"
+   ],
+   "icone": "Sambar",
+   "classe": 7,
+   "en": "Sambar",
+   "pop": "sambar",
+   "seuils": [
+    67.92,
+    124.21,
+    166.43
+   ],
+   "ocr": [
+    "sambar"
+   ]
+  },
+  {
+   "nom": "Sanglier",
+   "hash": "0x286590aa",
+   "hash_alt": [
+    "0x717872ca",
+    "0xf0951a4c",
+    "0xf757fadb"
+   ],
+   "icone": "WildBoar",
+   "classe": 5,
+   "en": "Wild Boar",
+   "pop": "wildboar",
+   "seuils": [
+    37.5,
+    98.5,
+    144.25
+   ],
+   "ocr": [
+    "sanglier"
+   ]
+  },
+  {
+   "nom": "Sarcelle à ailes vertes",
+   "hash": "0xe98927a8",
+   "hash_alt": [
+    "0x6fbbcbf9",
+    "0xbd3d1daf",
+    "0x9dbaaa74",
+    "0x82c66a9f"
+   ],
+   "icone": "GreenWingTeal",
+   "classe": 1,
+   "en": "Green Winged Teal",
+   "pop": "eurasianteal",
+   "seuils": [
+    340.0,
+    420.0,
+    480.0
+   ],
+   "ocr": [
+    "sarcelle a ailes vertes"
+   ]
+  },
+  {
+   "nom": "Sarcelle cannelle",
+   "hash": "0x525d772f",
+   "hash_alt": [
+    "0xb8bace04"
+   ],
+   "icone": "CinnamonTeal",
+   "classe": 1,
+   "en": "Cinnamon Teal",
+   "pop": "cinnamonteal",
+   "seuils": [
+    3.36,
+    4.08,
+    4.62
+   ],
+   "ocr": [
+    "sarcelle cannelle"
+   ]
+  },
+  {
+   "nom": "Sarcelle d'hiver",
+   "hash": "0x26196b56",
+   "hash_alt": [
+    "0xa7cd929e"
+   ],
+   "icone": "EurasianTeal",
+   "classe": 1,
+   "en": "Eurasian Teal",
+   "pop": "eurasianteal",
+   "seuils": [
+    312.0,
+    336.0,
+    354.0
+   ],
+   "ocr": [
+    "sarcelle dhiver"
+   ]
+  },
+  {
+   "nom": "Springbok",
+   "hash": "0x187f5cac",
+   "hash_alt": [],
+   "icone": "Springbok",
+   "classe": 3,
+   "en": "Springbok",
+   "pop": "springbok",
+   "seuils": [
+    36.46,
+    60.51,
+    78.55
+   ],
+   "ocr": [
+    "springbok"
+   ]
+  },
+  {
+   "nom": "Tapir du Brésil",
+   "hash": "0xbb636409",
+   "hash_alt": [
+    "0x4f5fdd7d",
+    "0x8893d605",
+    "0x46d63ccc",
+    "0xf4fdec50",
+    "0x36241d60"
+   ],
+   "icone": "SouthAmericanTapir",
+   "classe": 6,
+   "en": "South American Tapir",
+   "pop": "tapir",
+   "seuils": [
+    102.0,
+    126.0,
+    144.0
+   ],
+   "ocr": [
+    "tapir du bresil"
+   ]
+  },
+  {
+   "nom": "Taruca",
+   "hash": "0x21f6f731",
+   "hash_alt": [],
+   "icone": "Taruca",
+   "classe": 3,
+   "en": "Taruca",
+   "pop": "taruca",
+   "seuils": [
+    67.39,
+    86.97,
+    101.66
+   ],
+   "ocr": [
+    "taruca"
+   ]
+  },
+  {
+   "nom": "Tétras sombre",
+   "hash": "0x85ffb035",
+   "hash_alt": [
+    "0x7725f513"
+   ],
+   "icone": "DuskyGrouse",
+   "classe": 1,
+   "en": "Dusky Grouse",
+   "pop": "duskygrouse",
+   "seuils": [
+    88.0,
+    124.0,
+    151.0
+   ],
+   "ocr": [
+    "tetras sombre"
+   ]
+  },
+  {
+   "nom": "Tétras-lyre",
+   "hash": "0xb4da4f91",
+   "hash_alt": [
+    "0x7200b6c3"
+   ],
+   "icone": "BlackGrouse",
+   "classe": 1,
+   "en": "Black Grouse",
+   "pop": "blackgrouse",
+   "seuils": [
+    85.0,
+    105.0,
+    120.0
+   ],
+   "ocr": [
+    "tetraslyre"
+   ]
+  },
+  {
+   "nom": "Tigre du Bengale",
+   "hash": "0x07966a1f",
+   "hash_alt": [
+    "0x8833eb1f"
+   ],
+   "icone": "BengalTiger",
+   "classe": 9,
+   "en": "Bengal Tiger",
+   "pop": "bengaltiger",
+   "seuils": [
+    36.0,
+    48.0,
+    57.0
+   ],
+   "ocr": [
+    "tigre du bengale"
+   ]
+  },
+  {
+   "nom": "Vigogne",
+   "hash": "0xdc8d674f",
+   "hash_alt": [],
+   "icone": "Vicuna",
+   "classe": 3,
+   "en": "Vicuña",
+   "pop": "vicuna",
+   "seuils": [
+    172.0,
+    196.0,
+    214.0
+   ],
+   "ocr": [
+    "vigogne"
+   ]
+  },
+  {
+   "nom": "Vison d'Amérique",
+   "hash": "0x840b27ab",
+   "hash_alt": [
+    "0x2eed6792",
+    "0x3f434981"
+   ],
+   "icone": "AmericanMink",
+   "classe": 1,
+   "en": "American Mink",
+   "pop": "americanmink",
+   "seuils": [
+    88.0,
+    124.0,
+    151.0
+   ],
+   "ocr": [
+    "vison damerique"
+   ]
+  },
+  {
+   "nom": "Wapiti de Manitoba",
+   "hash": "0x2984678b",
+   "hash_alt": [
+    "0xc496dbf8"
+   ],
+   "icone": "ManitobanElk",
+   "classe": 7,
+   "en": "Manitoban Elk",
+   "pop": "manitobanelk",
+   "seuils": [
+    149.13,
+    325.38,
+    457.56
+   ],
+   "ocr": [
+    "wapiti de manitoba"
+   ]
+  },
+  {
+   "nom": "Wapiti de Roosevelt",
+   "hash": "0x3fc0e075",
+   "hash_alt": [
+    "0xbaadd29d"
+   ],
+   "icone": "RooseveltElk",
+   "classe": 7,
+   "en": "Roosevelt Elk",
+   "pop": "rooseveltelk",
+   "seuils": [
+    128.7,
+    272.78,
+    380.84
+   ],
+   "ocr": [
+    "wapiti de roosevelt"
+   ]
+  },
+  {
+   "nom": "Wapiti des Rocheuses",
+   "hash": "0x6a640228",
+   "hash_alt": [
+    "0xdffe0045",
+    "0xc2befed7",
+    "0x2dd5d0a0"
+   ],
+   "icone": "RockyMountainElk",
+   "classe": 7,
+   "en": "Rocky Mountain Elk",
+   "pop": "rooseveltelk",
+   "seuils": [
+    177.86,
+    351.32,
+    481.41
+   ],
+   "ocr": [
+    "wapiti des rocheuses"
+   ]
+  },
+  {
+   "nom": "Yak sauvage",
+   "hash": "0x28c80406",
+   "hash_alt": [
+    "0x31e3b24b",
+    "0xc1c16004"
+   ],
+   "icone": "WildYak",
+   "classe": 9,
+   "en": "Wild Yak",
+   "pop": "wildyak",
+   "seuils": [
+    174.6,
+    230.96,
+    273.23
+   ],
+   "ocr": [
+    "yak sauvage"
+   ]
+  },
+  {
+   "nom": "Élan",
+   "hash": "0xc7fdcc52",
+   "hash_alt": [],
+   "icone": "Moose",
+   "classe": 8,
+   "en": "Moose",
+   "pop": "moose",
+   "seuils": [
+    86.22,
+    194.09,
+    274.99
+   ],
+   "ocr": [
+    "elan"
+   ]
+  }
+ ],
+ "taille_icone": 44,
+ "dossier_icones": "",
+ "noms_reserves": {
+  "0": "Hirschfelden",
+  "1": "Layton Lake",
+  "2": "Medved-Taïga",
+  "3": "Vurhonga Savanna",
+  "4": "Parque Fernando",
+  "6": "Yukon Valley",
+  "8": "Cuatro Colinas",
+  "9": "Silver Ridge Peaks",
+  "10": "Te Awaroa",
+  "11": "Rancho Del Arroyo",
+  "12": "Mississippi Acres",
+  "13": "Revontuli Coast",
+  "14": "New England Mountains",
+  "16": "Emerald Coast",
+  "17": "Sundarpatan",
+  "19": "Askiy Ridge"
+ },
+ "reserves": {
+  "1": {
+   "nom": "Layton Lake",
+   "icones": [
+    "blackbear",
+    "blacktaildeer",
+    "coyote",
+    "jackrabbit",
+    "mallard",
+    "moose",
+    "rooseveltelk",
+    "turkey",
+    "whitetaildeer"
+   ]
+  },
+  "2": {
+   "nom": "Medved Taiga",
+   "icones": [
+    "brownbear",
+    "greywolf",
+    "lynx",
+    "moose",
+    "muskdeer",
+    "reindeer",
+    "westerncapercaillie",
+    "wildboar"
+   ]
+  },
+  "3": {
+   "nom": "Vurhonga Savanna",
+   "icones": [
+    "bluewildebeest",
+    "capebuffalo",
+    "eurasianwigeon",
+    "gemsbok",
+    "lesserkudu",
+    "lion",
+    "scrubhare",
+    "sidestripedjackal",
+    "springbok",
+    "warthog"
+   ]
+  },
+  "12": {
+   "nom": "Mississippi Acres",
+   "icones": [
+    "alligator",
+    "blackbear",
+    "ectrabbit",
+    "eurasianteal",
+    "feralpig",
+    "grayfox",
+    "quail",
+    "raccoon",
+    "turkey",
+    "whitetaildeer"
+   ]
+  },
+  "13": {
+   "nom": "Revontuli Coast",
+   "icones": [
+    "blackgrouse",
+    "brownbear",
+    "canadagoose",
+    "eurasianteal",
+    "eurasianwigeon",
+    "goldeneye",
+    "greylaggoose",
+    "hazelgrouse",
+    "lynx",
+    "mallard",
+    "moose",
+    "mountainhare",
+    "raccoondog",
+    "tuftedduck",
+    "tundrabeangoose",
+    "westerncapercaillie",
+    "whitetaildeer",
+    "willowptarmigan"
+   ]
+  },
+  "14": {
+   "nom": "New England Mountains",
+   "icones": [
+    "blackbear",
+    "bobcat",
+    "coyote",
+    "ectrabbit",
+    "eurasianteal",
+    "goldeneye",
+    "grayfox",
+    "mallard",
+    "moose",
+    "pheasant",
+    "quail",
+    "raccoon",
+    "redfox",
+    "turkey",
+    "whitetaildeer"
+   ]
+  },
+  "16": {
+   "nom": "Emerald Coast",
+   "icones": [
+    "axisdeer",
+    "banteng",
+    "crocodile",
+    "fallowdeer",
+    "feralgoat",
+    "feralpig",
+    "hogdeer",
+    "javanrusa",
+    "kangaroo",
+    "magpiegoose",
+    "reddeer",
+    "redfox",
+    "sambar",
+    "stubblequail"
+   ]
+  },
+  "19": {
+   "nom": "Askiy Ridge",
+   "icones": [
+    "beaver",
+    "bighornsheep",
+    "blackbear",
+    "canadagoose",
+    "duskygrouse",
+    "greywolf",
+    "mallard",
+    "manitobanelk",
+    "moose",
+    "mountaingoat",
+    "muledeer",
+    "pheasant",
+    "pintail",
+    "pronghorn",
+    "snowgoose",
+    "whitetaildeer",
+    "woodbison",
+    "woodduck",
+    "woodlandcaribou"
+   ]
+  }
+ },
+ "hashes_population": {
+  "0x1a5d1561": "eurorabbit",
+  "0xc5fa6c5d": "canadagoose",
+  "0x7d804490": "redfox",
+  "0x8527afd1": "redfox",
+  "0x7a5dc096": "roedeer",
+  "0x9bae9443": "roedeer",
+  "0x2f9ac7b7": "fallowdeer",
+  "0x8cbeb4a": "wildboar",
+  "0x5da156c9": "wildboar",
+  "0xd8b6a893": "reddeer",
+  "0x1998199c": "reddeer",
+  "0x3efc8f2b": "bison",
+  "0x7193a92e": "mallard",
+  "0x49241cfb": "jackrabbit",
+  "0xb54e5e8b": "coyote",
+  "0xd78e5f19": "blacktaildeer",
+  "0xe53d3987": "whitetaildeer",
+  "0x9119da8d": "blackbear",
+  "0x94979cf9": "rooseveltelk",
+  "0x143160e8": "moose",
+  "0x6c0365e2": "moose",
+  "0x4705d5b": "muskdeer",
+  "0x6a0d3a58": "reindeer",
+  "0x6c1faf80": "lynx",
+  "0x72a82aab": "brownbear",
+  "0x74e5bc8e": "scrubhare",
+  "0x2fdcaf40": "sidestripedjackal",
+  "0xf243b31e": "springbok",
+  "0x7489dc93": "lesserkudu",
+  "0xb79e88b2": "warthog",
+  "0xaf54ec2": "bluewildebeest",
+  "0x4471af29": "gemsbok",
+  "0x82770585": "lion",
+  "0xc55bb24f": "capebuffalo",
+  "0x68b2deb2": "cinnamonteal",
+  "0x671d4603": "blackbuck",
+  "0xcb0da701": "axisdeer",
+  "0x2dd9214b": "puma",
+  "0xb0113e10": "muledeer",
+  "0x4ae050ab": "harlequinduck",
+  "0xd15dfa04": "greywolf",
+  "0xa58d7467": "caribou",
+  "0xd0b0397e": "grizzlybear",
+  "0xd9ca14ca": "plainsbison",
+  "0x8800170d": "europeanhare",
+  "0x3d39e423": "iberianmufflon",
+  "0xb24527cb": "rondaibex",
+  "0x6e5a275a": "beceiteibex",
+  "0xf9d247a6": "gredosibex",
+  "0x1c2cab9": "southeasternibex",
+  "0x117de092": "iberianwolf",
+  "0x2d30b3ce": "pronghorn",
+  "0x42832763": "mountaingoat",
+  "0x4aef8190": "bighornsheep",
+  "0xb99fe58f": "rooseveltelk",
+  "0x81e18062": "turkey",
+  "0xba6f80f5": "sikadeer",
+  "0x39a2566c": "chamois",
+  "0x2d774864": "feralpig",
+  "0xc1784891": "feralgoat",
+  "0xc5d0c033": "pheasant",
+  "0x74cde657": "antilopejackrabbit",
+  "0x6b20cb0d": "peccary",
+  "0x16272898": "turkey",
+  "0xc500a572": "peccary",
+  "0xab96b2a": "bobcat",
+  "0x6b7bbb47": "turkey",
+  "0x47fbe619": "ectrabbit",
+  "0x641a2a22": "quail",
+  "0x3c761ce6": "raccoon",
+  "0x7e2215fb": "grayfox",
+  "0xbaf2d3a2": "alligator",
+  "0x2b03aa7": "mallard",
+  "0x3130989": "willowptarmigan",
+  "0xf0e0c0d": "goldeneye",
+  "0x1fc06069": "mountainhare",
+  "0x3c8f0fdf": "tuftedduck",
+  "0x4d6a0968": "blackgrouse",
+  "0x52ef84dd": "tundrabeangoose",
+  "0x68a8f118": "willowptarmigan",
+  "0x6cf26075": "hazelgrouse",
+  "0x8b196622": "eurasianteal",
+  "0x93119a6a": "westerncapercaillie",
+  "0xcd28471f": "greylaggoose",
+  "0xf26ed19d": "raccoondog",
+  "0x98898bc6": "bobcat",
+  "0xcca8fdf2": "eurasianteal",
+  "0x739a4f18": "kangaroo",
+  "0xba302e00": "crocodile",
+  "0xa46df63d": "banteng",
+  "0xd0bad3b3": "javanrusa",
+  "0x68a2ca": "hogdeer",
+  "0x5a6bdc6e": "magpiegoose",
+  "0x8ff3825f": "sambar",
+  "0xc7863902": "stubblequail",
+  "0x8d561a7": "fallowdeer",
+  "0x1ba02d21": "bluesheep",
+  "0x667fd673": "snowleopard",
+  "0x6afee60d": "nilgai",
+  "0x70b57f22": "tibetanfox",
+  "0x7db513d7": "wildyak",
+  "0xa422c7f7": "barasingha",
+  "0xa6600b19": "woollyhare",
+  "0xbfa52415": "bengaltiger",
+  "0xfb4c7ad6": "tahr",
+  "0x85ab7ecc": "muntjac",
+  "0xb4fa5acb": "gadwalli",
+  "0xdc04b632": "ferruginousduck",
+  "0x76bd575": "manitobanelk",
+  "0x258d2bf1": "woodlandcaribou",
+  "0x2e23a6bb": "woodbison",
+  "0x30b0ff0d": "woodduck",
+  "0x359ed173": "pintail",
+  "0xbd743bae": "snowgoose",
+  "0xe083e2a0": "duskygrouse",
+  "0x7309b0d": "woodcock",
+  "0x9dcd15da": "eurobadger",
+  "0x833a5ec5": "redfox",
+  "0x8c64b1c1": "pinemarten",
+  "0x9b24ad93": "americanmink",
+  "0xf15b4f5e": "redgrouse",
+  "0x1ef56efa": "taruca",
+  "0x26285883": "coati",
+  "0x4f3179a5": "ocelot",
+  "0x9867b3ea": "vicuna",
+  "0x9d77c6a9": "spectacledbear",
+  "0xadf85a22": "jaguar",
+  "0xb0d19036": "tapir",
+  "0xd5be8fc1": "caiman",
+  "0xed22ca6d": "capybara",
+  "0xf156bc8f": "grison",
+  "0x941abe8": "moose",
+  "0x520122f": "eurasianwigeon",
+  "0xe86a46b0": "beaver"
+ }
+}

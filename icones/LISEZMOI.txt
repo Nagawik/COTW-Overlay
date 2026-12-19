@@ -1,0 +1,3 @@
+The animal icons are not included in this repository: they come from the community wiki and belong to their respective authors.
+Without them the overlay still works and shows animal names instead of icons.
+To get the icons in the overlay, place PNG files named after the "icone" field of suivi.json (for example EuropeanBison.png) in this folder before running Creer_exe.bat or LancerTout.bat.
